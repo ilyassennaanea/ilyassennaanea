@@ -43,3 +43,24 @@ I'm a web development student passionate about building modern websites and appl
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ilyassennaanea)
 
 🇲🇦 Morocco
+
+---
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ilyassennaanea&show_icons=true&theme=tokyonight)
+
+## 💻 Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ilyassennaanea&layout=compact&theme=tokyonight)
+
+## 🚀 Featured Projects
+
+### 📚 SkillNest
+Database management project using MySQL and Docker.
+
+### 🌱 FloraDesk
+Nursery inventory management application.
+
+---
+⭐ Thanks for visiting my profile!
