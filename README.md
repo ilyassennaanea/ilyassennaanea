@@ -31,14 +31,6 @@ I'm a web development student passionate about building modern websites and appl
 
 ---
 
-## 📂 Featured Projects
-
-- 🌱 **FloraDesk** — Nursery inventory management.
-- 📚 **SkillNest** — Database project using MySQL and Docker.
-
----
-
-## 📫 Connect With Me
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ilyassennaanea)
 
